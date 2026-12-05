@@ -43,6 +43,5 @@ for comb in combs:
     for o in comb:
         c = perform_op(c, o)
     nums.add(c)
-    # break
 
 print(sum(nums))
